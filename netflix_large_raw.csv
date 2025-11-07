@@ -1,0 +1,201 @@
+show_id,type,title,director,country,date_added,release_year,rating,duration,listed_in
+s1,TV Show,You,Steven Spielberg,Canada,"July 19, 2019",2012,,3 Seasons,"Action, Crime"
+s2,Movie,Lucifer,Steven Spielberg,Canada,"January 5, 2020",2017,,4 Seasons,"Crime, Comedy"
+s3,TV Show,The 100,David Fincher,United States, ,1995,R,176 min,"Romance, Horror, Action"
+s4,TV Show,The Crown,,Spain,"March 11, 2021",2019,,2 Seasons,Comedy
+s5,Movie,Breaking Bad,Steven Spielberg,,"July 19, 2019",2019,,3 Seasons,Sci-Fi
+s6,Movie,Shadow and Bone,Various,Canada,"July 19, 2019",2005,TV-14,112 min,"Romance, Thriller, Sci-Fi"
+s7,TV Show,Outer Banks,Steven Spielberg,Canada,"January 5, 2020",2004,PG-13,103 min,"Thriller, Sci-Fi"
+s8,TV Show,The 100,Various,Germany,"April 1, 2022",1999,TV-MA,98 min,"Action, Romance, Drama"
+s9,TV Show,The Witcher,Steven Spielberg,South Korea,,2023,PG-13,107 min,"Sci-Fi, Thriller"
+s10,Movie,Riverdale,David Fincher,United States,"January 5, 2020",2016,R,146 min,Sci-Fi
+s11,Movie,The Crown,,India, ,2020,PG,92 min,"Sci-Fi, Crime"
+s12,Movie,Sex Education,Steven Spielberg,India,"January 5, 2020",1998,PG,117 min,"Action, Comedy"
+s13,TV Show,The Crown,David Fincher,United Kingdom,"January 5, 2020",2012,PG-13,121 min,"Action, Horror"
+s14,TV Show,Riverdale,Unknown,,"March 11, 2021",2015,,121 min,"Drama, Action, Crime"
+s15,Movie,Squid Game,,United States,,2007,PG-13,170 min,Comedy
+s16,TV Show,Outer Banks,,United States, ,2006,PG,140 min,"Crime, Horror"
+s17,TV Show,Alice in Borderland,Various,Spain,"July 19, 2019",2005,,173 min,"Romance, Horror, Crime"
+s18,TV Show,Enola Holmes,Unknown,United States,"April 1, 2022",2013,PG-13,69 min,"Crime, Romance, Sci-Fi"
+s19,TV Show,Ozark,Christopher Nolan,,"April 1, 2022",2014,R,155 min,Thriller
+s20,TV Show,Vikings,,Canada,,2004,PG,5 Seasons,Action
+s21,Movie,Money Heist,Unknown,United States, ,2014,PG-13,107 min,Romance
+s22,Movie,Ozark,,United Kingdom,"April 1, 2022",2017,PG,124 min,"Thriller, Romance, Sci-Fi"
+s23,Movie,Sex Education,Steven Spielberg,South Korea, ,2008,PG-13,4 Seasons,Thriller
+s24,TV Show,Ozark,,Canada,"April 1, 2022",2014,PG-13,166 min,"Crime, Thriller, Horror"
+s25,Movie,Bird Box,,,"January 5, 2020",1996,,170 min,Sci-Fi
+s26,TV Show,Black Mirror,Steven Spielberg,Spain,,2021,R,6 Seasons,Comedy
+s27,TV Show,Vikings,Steven Spielberg,Spain,"January 5, 2020",2005,R,163 min,Horror
+s28,Movie,Stranger Things,,India, ,2015,PG-13,5 Seasons,Thriller
+s29,TV Show,Wednesday,,United Kingdom,"April 1, 2022",1996,TV-14,159 min,"Action, Horror"
+s30,TV Show,Manifest,Various,Canada,,2014,TV-MA,101 min,"Sci-Fi, Crime, Action"
+s31,Movie,Breaking Bad,Unknown,India,"January 5, 2020",2015,PG,123 min,"Crime, Thriller, Romance"
+s32,Movie,Alice in Borderland,Christopher Nolan,India,"July 19, 2019",2011,TV-MA,1 Seasons,Thriller
+s33,TV Show,Manifest,,Canada,,2010,TV-MA,102 min,"Action, Romance, Sci-Fi"
+s34,Movie,Bird Box,Unknown,Spain,,2012,TV-14,7 Seasons,"Crime, Sci-Fi, Action"
+s35,Movie,Lupin,Various,Spain,"March 11, 2021",1998,R,2 Seasons,"Thriller, Sci-Fi"
+s36,Movie,Alice in Borderland,,United Kingdom,,2012,TV-MA,4 Seasons,Action
+s37,TV Show,Extraction,Steven Spielberg,Spain,"April 1, 2022",2021,PG-13,7 Seasons,"Horror, Action"
+s38,Movie,The Irishman,,Germany,"January 5, 2020",2002,R,111 min,Horror
+s39,TV Show,Dark,Steven Spielberg,Spain,"January 5, 2020",1998,,152 min,Action
+s40,Movie,Shadow and Bone,David Fincher,United Kingdom,"March 11, 2021",2018,PG-13,7 Seasons,"Comedy, Thriller"
+s41,Movie,Stranger Things,David Fincher,South Korea,,2017,TV-14,5 Seasons,Action
+s42,Movie,Lucifer,Various,United Kingdom,,2022,PG,164 min,"Horror, Sci-Fi, Romance"
+s43,Movie,Black Mirror,,Spain,,2006,TV-14,111 min,"Sci-Fi, Drama, Romance"
+s44,Movie,Bird Box,Unknown,United States,"July 19, 2019",2004,R,4 Seasons,"Drama, Horror"
+s45,Movie,Riverdale,David Fincher,United Kingdom, ,2013,TV-14,94 min,"Sci-Fi, Thriller"
+s46,Movie,Money Heist,Various,United States,"July 19, 2019",2019,R,151 min,Romance
+s47,Movie,Shadow and Bone,David Fincher,Canada,"April 1, 2022",2006,TV-14,60 min,"Crime, Comedy, Action"
+s48,Movie,Money Heist,Steven Spielberg,,"July 19, 2019",2006,TV-MA,7 Seasons,Action
+s49,TV Show,Sex Education,Christopher Nolan,South Korea,"March 11, 2021",2015,TV-14,120 min,Comedy
+s50,TV Show,Alice in Borderland,Steven Spielberg,United States,"January 5, 2020",2004,,5 Seasons,"Horror, Sci-Fi"
+s51,Movie,Narcos,,United Kingdom, ,2016,TV-MA,7 Seasons,Thriller
+s52,Movie,Narcos,Steven Spielberg,,"March 11, 2021",2004,PG-13,2 Seasons,"Sci-Fi, Romance"
+s53,TV Show,The Crown,Various,Japan, ,2015,TV-MA,5 Seasons,"Comedy, Action"
+s54,TV Show,Dark,,United Kingdom,"March 11, 2021",2012,,6 Seasons,Action
+s55,Movie,Outer Banks,,, ,2005,R,177 min,Drama
+s56,TV Show,Cobra Kai,David Fincher,Germany,"January 5, 2020",2005,PG-13,85 min,Sci-Fi
+s57,Movie,Vikings,Unknown,,,2013,TV-14,8 Seasons,Crime
+s58,Movie,Wednesday,,Canada,"April 1, 2022",2022,R,1 Seasons,"Comedy, Romance, Thriller"
+s59,Movie,Riverdale,David Fincher,United States,"April 1, 2022",1999,,5 Seasons,"Action, Crime, Drama"
+s60,TV Show,Shadow and Bone,David Fincher,,,2017,,86 min,Action
+s61,TV Show,Cobra Kai,Christopher Nolan,United States,"April 1, 2022",2013,TV-14,7 Seasons,"Comedy, Crime"
+s62,Movie,Cobra Kai,Steven Spielberg,Spain, ,2002,TV-MA,89 min,"Drama, Sci-Fi"
+s63,TV Show,The Witcher,Steven Spielberg,, ,2010,TV-MA,146 min,"Romance, Thriller, Drama"
+s64,Movie,Cobra Kai,,United States,"March 11, 2021",2005,TV-14,139 min,"Thriller, Comedy, Romance"
+s65,TV Show,Peaky Blinders,Steven Spielberg,Spain,"April 1, 2022",2002,TV-14,6 Seasons,"Romance, Drama"
+s66,Movie,The Irishman,David Fincher,Germany, ,1996,PG,169 min,"Drama, Crime, Sci-Fi"
+s67,TV Show,Peaky Blinders,Various,Canada,,2005,TV-14,1 Seasons,"Horror, Drama"
+s68,Movie,Lupin,,Canada,"January 5, 2020",2017,PG-13,5 Seasons,Sci-Fi
+s69,TV Show,Sex Education,,United States,"April 1, 2022",2009,R,4 Seasons,"Drama, Romance"
+s70,TV Show,The Irishman,Various,Canada, ,2006,PG,86 min,"Comedy, Crime, Thriller"
+s71,Movie,The Irishman,,United Kingdom,"July 19, 2019",1997,,2 Seasons,"Horror, Thriller, Sci-Fi"
+s72,Movie,The Witcher,,Germany,"April 1, 2022",1996,TV-MA,117 min,"Sci-Fi, Drama, Action"
+s73,Movie,Money Heist,,,,2021,R,4 Seasons,"Drama, Horror, Action"
+s74,TV Show,The Witcher,David Fincher,India, ,2004,PG-13,179 min,"Comedy, Crime, Drama"
+s75,Movie,Extraction,Unknown,United Kingdom,,1996,TV-MA,159 min,Horror
+s76,TV Show,The Witcher,,United Kingdom, ,2023,TV-14,4 Seasons,"Horror, Sci-Fi"
+s77,Movie,The 100,Steven Spielberg,India,"March 11, 2021",2010,TV-MA,2 Seasons,Drama
+s78,TV Show,Money Heist,Steven Spielberg,India,"July 19, 2019",2023,PG-13,1 Seasons,"Comedy, Thriller"
+s79,Movie,Alice in Borderland,David Fincher,Canada,"January 5, 2020",2012,TV-MA,1 Seasons,"Action, Horror"
+s80,TV Show,Dark,,United States,"January 5, 2020",1998,PG,149 min,Comedy
+s81,TV Show,The Queen's Gambit,Various,Japan, ,1998,TV-14,5 Seasons,Comedy
+s82,TV Show,Breaking Bad,Various,South Korea,"March 11, 2021",2020,,179 min,Crime
+s83,TV Show,Bird Box,Various,United States,,2005,PG-13,77 min,"Action, Horror"
+s84,TV Show,Enola Holmes,Unknown,Canada,,2017,,2 Seasons,"Sci-Fi, Comedy"
+s85,TV Show,Narcos,Unknown,Spain,"January 5, 2020",2023,PG,2 Seasons,"Crime, Comedy, Thriller"
+s86,Movie,Bird Box,,United Kingdom,"April 1, 2022",2004,,175 min,Horror
+s87,TV Show,Elite,Christopher Nolan,India,"January 5, 2020",2019,PG-13,61 min,"Action, Sci-Fi"
+s88,Movie,You,Christopher Nolan,Japan,"July 19, 2019",2020,TV-14,153 min,Drama
+s89,Movie,Dark,Christopher Nolan,Canada, ,2022,PG-13,135 min,"Horror, Crime"
+s90,Movie,Black Mirror,,India,,2010,,87 min,"Thriller, Romance"
+s91,TV Show,Lucifer,Unknown,India,,2008,TV-14,8 Seasons,"Thriller, Drama, Romance"
+s92,Movie,Manifest,David Fincher,,,2003,PG,161 min,"Action, Comedy, Crime"
+s93,Movie,The Witcher,,Spain,"July 19, 2019",2012,PG,67 min,"Comedy, Sci-Fi, Crime"
+s94,Movie,Manifest,,South Korea,"January 5, 2020",2017,,1 Seasons,"Comedy, Sci-Fi, Horror"
+s95,Movie,Shadow and Bone,Unknown,United States,,2018,TV-14,8 Seasons,Sci-Fi
+s96,TV Show,Alice in Borderland,Steven Spielberg,United States,"January 5, 2020",2010,,178 min,Horror
+s97,Movie,Bird Box,Steven Spielberg,Japan,,1999,TV-MA,5 Seasons,Crime
+s98,Movie,The Irishman,Unknown,Japan,"March 11, 2021",2010,TV-MA,121 min,Comedy
+s99,Movie,The Crown,Steven Spielberg,Spain,,2012,PG,5 Seasons,"Comedy, Crime"
+s100,TV Show,Narcos,,United Kingdom,"March 11, 2021",2019,PG,5 Seasons,"Comedy, Horror"
+s101,TV Show,Narcos,Christopher Nolan,Germany, ,2019,PG,176 min,"Romance, Thriller, Action"
+s102,Movie,Lucifer,,Japan,"April 1, 2022",1996,,168 min,"Thriller, Crime, Sci-Fi"
+s103,TV Show,The Witcher,,United Kingdom,"January 5, 2020",2019,TV-14,121 min,"Comedy, Action"
+s104,Movie,Elite,Christopher Nolan,United Kingdom, ,1995,PG,8 Seasons,"Comedy, Crime, Thriller"
+s105,TV Show,Lucifer,,South Korea,"July 19, 2019",1997,,131 min,"Drama, Action"
+s106,TV Show,Sex Education,Christopher Nolan,,,2022,PG-13,5 Seasons,Romance
+s107,TV Show,Riverdale,,Japan,"March 11, 2021",2006,TV-MA,2 Seasons,"Sci-Fi, Drama"
+s108,TV Show,The Witcher,Steven Spielberg,South Korea,"April 1, 2022",2017,PG,153 min,"Comedy, Romance"
+s109,Movie,Peaky Blinders,David Fincher,Japan,"April 1, 2022",2007,,174 min,Horror
+s110,TV Show,Shadow and Bone,,Germany,"March 11, 2021",2015,TV-MA,8 Seasons,Sci-Fi
+s111,Movie,The Crown,Various,South Korea,"March 11, 2021",1998,TV-MA,67 min,"Action, Sci-Fi"
+s112,TV Show,The Witcher,Steven Spielberg,India, ,2023,PG-13,138 min,"Thriller, Horror, Sci-Fi"
+s113,TV Show,Peaky Blinders,David Fincher,South Korea,,2017,TV-14,8 Seasons,Sci-Fi
+s114,Movie,Alice in Borderland,Unknown,Canada,"July 19, 2019",2020,TV-MA,7 Seasons,"Horror, Romance, Sci-Fi"
+s115,Movie,Narcos,,United Kingdom,"March 11, 2021",2015,PG,65 min,"Crime, Action"
+s116,TV Show,Outer Banks,,United States,"January 5, 2020",2011,PG,3 Seasons,"Comedy, Action, Thriller"
+s117,Movie,Stranger Things,Various,Spain,"July 19, 2019",2018,PG,170 min,Crime
+s118,TV Show,Outer Banks,,Germany,,2020,TV-14,4 Seasons,"Sci-Fi, Drama, Comedy"
+s119,TV Show,Sex Education,Unknown,India,,1996,PG,130 min,"Sci-Fi, Horror, Action"
+s120,TV Show,Lucifer,,United States,"January 5, 2020",1999,TV-MA,4 Seasons,"Romance, Action"
+s121,TV Show,You,Various,, ,2018,PG,8 Seasons,Thriller
+s122,TV Show,Money Heist,Various,South Korea,"July 19, 2019",2019,TV-14,7 Seasons,"Drama, Thriller"
+s123,TV Show,Elite,Various,Canada,,2023,TV-14,5 Seasons,"Sci-Fi, Crime"
+s124,TV Show,Riverdale,Steven Spielberg,United States,"April 1, 2022",2021,,3 Seasons,"Horror, Sci-Fi"
+s125,Movie,Elite,Steven Spielberg,India,"January 5, 2020",2018,R,1 Seasons,Drama
+s126,Movie,The 100,David Fincher,Canada,"March 11, 2021",1995,TV-14,3 Seasons,Action
+s127,Movie,Breaking Bad,Various,Canada, ,2000,,8 Seasons,"Comedy, Sci-Fi, Thriller"
+s128,Movie,Breaking Bad,Steven Spielberg,Spain,"July 19, 2019",2012,PG-13,156 min,Comedy
+s129,Movie,Extraction,Unknown,Japan,,2020,PG,141 min,"Romance, Drama, Action"
+s130,Movie,Vikings,Various,,,2000,TV-14,157 min,"Romance, Action"
+s131,Movie,Breaking Bad,Christopher Nolan,Canada, ,2022,TV-14,111 min,Horror
+s132,TV Show,Cobra Kai,,United Kingdom,,2019,R,6 Seasons,"Romance, Thriller, Sci-Fi"
+s133,TV Show,Cobra Kai,Christopher Nolan,United States,"March 11, 2021",1997,,3 Seasons,"Drama, Romance"
+s134,TV Show,You,Steven Spielberg,South Korea, ,2003,PG-13,1 Seasons,Sci-Fi
+s135,TV Show,Black Mirror,,United Kingdom,"March 11, 2021",1997,TV-MA,111 min,Horror
+s136,Movie,The Queen's Gambit,Unknown,India,"April 1, 2022",1997,PG-13,8 Seasons,Thriller
+s137,Movie,Breaking Bad,,South Korea,"January 5, 2020",2006,PG-13,148 min,"Action, Comedy, Drama"
+s138,Movie,Black Mirror,Various,United Kingdom,,2004,TV-MA,5 Seasons,"Comedy, Drama, Crime"
+s139,Movie,Dark,David Fincher,Spain,"March 11, 2021",2017,PG-13,4 Seasons,"Comedy, Drama, Horror"
+s140,Movie,Stranger Things,,,"March 11, 2021",2000,TV-14,6 Seasons,"Romance, Thriller"
+s141,Movie,The Irishman,Unknown,,,2001,TV-14,107 min,"Comedy, Horror"
+s142,TV Show,The Queen's Gambit,Christopher Nolan,Japan,"April 1, 2022",2000,PG-13,117 min,"Romance, Crime, Comedy"
+s143,Movie,Elite,Steven Spielberg,Japan,"January 5, 2020",2008,TV-14,97 min,Comedy
+s144,TV Show,Vikings,Christopher Nolan,Germany,"January 5, 2020",2018,TV-14,4 Seasons,Horror
+s145,TV Show,Enola Holmes,,Canada, ,2006,PG,95 min,"Comedy, Sci-Fi, Romance"
+s146,Movie,Cobra Kai,Various,United States,"March 11, 2021",2022,TV-14,7 Seasons,"Sci-Fi, Drama"
+s147,Movie,Lupin,,United States, ,2002,PG,92 min,Action
+s148,Movie,The Witcher,,Spain, ,2012,R,151 min,"Thriller, Crime"
+s149,Movie,You,,,"March 11, 2021",1995,PG-13,99 min,"Drama, Comedy, Action"
+s150,TV Show,Money Heist,Christopher Nolan,South Korea,,1995,PG-13,7 Seasons,"Crime, Thriller, Comedy"
+s151,TV Show,Peaky Blinders,Unknown,United States,,2000,TV-MA,168 min,"Crime, Action, Comedy"
+s152,TV Show,Alice in Borderland,,South Korea,"March 11, 2021",2006,TV-14,7 Seasons,"Drama, Sci-Fi"
+s153,Movie,Black Mirror,,Spain,"July 19, 2019",2012,PG,78 min,"Action, Thriller"
+s154,Movie,Cobra Kai,,Spain, ,2018,R,8 Seasons,"Thriller, Action, Romance"
+s155,TV Show,The 100,Christopher Nolan,South Korea,"July 19, 2019",2000,,4 Seasons,"Horror, Comedy"
+s156,TV Show,The 100,Steven Spielberg,United States, ,2019,,98 min,"Romance, Thriller, Action"
+s157,Movie,Extraction,Unknown,Japan,"July 19, 2019",2018,R,160 min,"Action, Sci-Fi, Thriller"
+s158,Movie,Money Heist,,India,,2001,TV-14,6 Seasons,"Romance, Horror, Drama"
+s159,TV Show,Outer Banks,,United States,"March 11, 2021",2008,R,136 min,Action
+s160,TV Show,Squid Game,,,"April 1, 2022",2016,TV-14,6 Seasons,"Horror, Comedy"
+s161,TV Show,The Queen's Gambit,Various,United States,"March 11, 2021",2009,,7 Seasons,"Crime, Thriller, Romance"
+s162,Movie,Dark,Various,Canada,"January 5, 2020",2014,TV-MA,66 min,"Crime, Horror"
+s163,TV Show,Peaky Blinders,Christopher Nolan,United Kingdom,"January 5, 2020",2011,TV-14,2 Seasons,"Comedy, Action, Crime"
+s164,Movie,Wednesday,Various,United States, ,2002,TV-MA,122 min,"Action, Sci-Fi, Horror"
+s165,TV Show,Peaky Blinders,,Canada, ,2016,TV-MA,172 min,"Crime, Comedy, Action"
+s166,Movie,The Queen's Gambit,Steven Spielberg,India,"July 19, 2019",2007,PG,1 Seasons,"Thriller, Drama"
+s167,Movie,Lucifer,,,"April 1, 2022",2018,,6 Seasons,"Horror, Action"
+s168,Movie,Cobra Kai,David Fincher,South Korea,"April 1, 2022",2019,PG-13,1 Seasons,Crime
+s169,Movie,Lucifer,Unknown,Canada,"March 11, 2021",2007,TV-14,81 min,"Crime, Sci-Fi"
+s170,TV Show,Extraction,David Fincher,United Kingdom,"March 11, 2021",2005,TV-MA,147 min,"Drama, Comedy, Horror"
+s171,TV Show,You,Unknown,,"April 1, 2022",2007,PG-13,4 Seasons,"Thriller, Comedy"
+s172,TV Show,Dark,Steven Spielberg,Germany,"January 5, 2020",2023,PG-13,62 min,"Action, Crime"
+s173,TV Show,The Crown,Unknown,Spain,"July 19, 2019",2020,TV-14,137 min,"Comedy, Crime, Thriller"
+s174,Movie,Breaking Bad,Unknown,United Kingdom, ,2013,R,8 Seasons,"Drama, Crime, Romance"
+s175,Movie,Extraction,David Fincher,Germany,,2017,PG,60 min,"Action, Romance"
+s176,Movie,Sex Education,David Fincher,South Korea,,2016,TV-MA,2 Seasons,"Horror, Thriller"
+s177,TV Show,Black Mirror,Various,Germany,"March 11, 2021",2017,TV-MA,104 min,"Sci-Fi, Romance, Action"
+s178,TV Show,The 100,Unknown,South Korea,"January 5, 2020",2010,,168 min,Drama
+s179,Movie,Dark,Various,United States, ,2015,TV-14,7 Seasons,Comedy
+s180,Movie,Outer Banks,,Spain,"July 19, 2019",2000,PG-13,176 min,"Comedy, Drama"
+s181,Movie,The Witcher,Unknown,Canada,"January 5, 2020",1995,,84 min,Horror
+s182,TV Show,Lucifer,,Germany, ,1999,PG,3 Seasons,Horror
+s183,Movie,Outer Banks,,Spain,"March 11, 2021",2019,,7 Seasons,"Drama, Horror"
+s184,TV Show,Riverdale,Steven Spielberg,South Korea,"July 19, 2019",1997,TV-14,87 min,"Crime, Drama, Thriller"
+s185,TV Show,The Queen's Gambit,,Germany,,2021,,174 min,"Crime, Action, Romance"
+s186,TV Show,Extraction,David Fincher,South Korea,"March 11, 2021",2019,R,5 Seasons,Action
+s187,Movie,Lucifer,Various,United Kingdom,"July 19, 2019",2005,PG-13,2 Seasons,"Sci-Fi, Drama"
+s188,Movie,Shadow and Bone,Unknown,Spain,"March 11, 2021",2001,,93 min,"Drama, Romance"
+s189,TV Show,Enola Holmes,,Japan,"January 5, 2020",1997,TV-14,136 min,Comedy
+s190,TV Show,The Irishman,,India,"April 1, 2022",2016,TV-MA,106 min,"Crime, Action, Horror"
+s191,TV Show,Manifest,Unknown,India, ,1998,PG,88 min,Crime
+s192,Movie,Enola Holmes,,Spain,"April 1, 2022",2014,TV-MA,1 Seasons,"Action, Drama, Horror"
+s193,TV Show,Extraction,David Fincher,Spain,,2007,R,7 Seasons,"Romance, Action, Crime"
+s194,Movie,Vikings,Christopher Nolan,,"March 11, 2021",2001,,2 Seasons,Sci-Fi
+s195,Movie,Outer Banks,David Fincher,Japan,"July 19, 2019",2012,PG,4 Seasons,Thriller
+s196,TV Show,Cobra Kai,,United Kingdom,"July 19, 2019",2012,TV-MA,3 Seasons,"Sci-Fi, Drama"
+s197,Movie,Dark,,Japan,"April 1, 2022",2015,,7 Seasons,"Horror, Action"
+s198,TV Show,Sex Education,Various,Japan, ,2023,,6 Seasons,Comedy
+s199,TV Show,Alice in Borderland,,Germany,"April 1, 2022",2000,PG,2 Seasons,"Comedy, Action"
+s200,Movie,Enola Holmes,Unknown,United Kingdom,"January 5, 2020",2021,TV-14,167 min,Sci-Fi
